@@ -3,9 +3,9 @@ module github.com/ondrejsikax/osv
 go 1.27.4
 
 require (
-	github.com/ondrejsikavibe/eml-app-vibe-v1 v0.0.0-20261128231527-df5a5a86e2ee
-	github.com/ondrejsikavibe/mail-to-vibe-v1 v0.0.0-20261128231018-24bddbc2c2c5
-	github.com/sikalabsvibe/sikalabs-proxmox-overview-v0 v0.0.0-20261230235802-9f2cf5b1d8d8
+	github.com/ondrejsikavibe/eml-app-vibe-v1 v0.0.0-20261230105229-30d71027383f
+	github.com/ondrejsikavibe/mail-to-vibe-v1 v0.0.0-20261230103546-190af5369f13
+	github.com/sikalabsvibe/sikalabs-proxmox-overview-v0 v0.0.0-20261231000053-f5754890b8bb
 	github.com/spf13/cobra v1.10.2
 )
 
@@ -16,9 +16,11 @@ require (
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/clipperhouse/displaywidth v0.11.0 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
+	github.com/coreos/go-oidc/v3 v3.21.0 // indirect
 	github.com/emersion/go-sasl v0.0.0-20241020182733-b788ff22d5a6 // indirect
 	github.com/emersion/go-smtp v0.26.0 // indirect
 	github.com/fatih/color v1.19.0 // indirect
+	github.com/go-jose/go-jose/v4 v4.1.4 // indirect
 	github.com/goccy/go-json v0.10.6 // indirect
 	github.com/gogs/chardet v0.0.0-20211120154057-b7413eaefb8f // indirect
 	github.com/gorilla/css v1.0.1 // indirect
@@ -50,6 +52,7 @@ require (
 	github.com/spf13/pflag v1.0.9 // indirect
 	github.com/ssor/bom v0.0.0-20170718123548-6386211fdfcf // indirect
 	golang.org/x/net v0.65.0 // indirect
+	golang.org/x/oauth2 v0.38.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.45.0 // indirect
