@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/ondrejsikavibe/eml-app-vibe-v1 v0.0.0-20261230105229-30d71027383f
 	github.com/ondrejsikavibe/mail-to-vibe-v1 v0.0.0-20261230103546-190af5369f13
-	github.com/sikalabsvibe/sikalabs-proxmox-overview-v0 v0.0.0-20261231000053-f5754890b8bb
+	github.com/sikalabsvibe/sikalabs-proxmox-overview-v0 v0.0.0-20261231002123-ea6357466eb5
 	github.com/spf13/cobra v1.10.2
 )
 

@@ -109,8 +109,8 @@ github.com/prometheus/procfs v0.22.0/go.mod h1:CvmFr/GVhIjIvWJZW3tgkODBQMRIf0EyW
 github.com/rogpeppe/go-internal v1.16.0 h1:O9DK+vNMDVGLr2BeZqmpLeMjiMNkuXfcqntWbZV6S5g=
 github.com/rogpeppe/go-internal v1.16.0/go.mod h1:DrUVZyrJU+txYW5/1kwtXQSMFio52ZOxX7yM1VHvnxs=
 github.com/russross/blackfriday/v2 v2.1.0/go.mod h1:+Rmxgy9KzJVeS9/2gXHxylqXiyQDYRxCVz55jmeOWTM=
-github.com/sikalabsvibe/sikalabs-proxmox-overview-v0 v0.0.0-20261231000053-f5754890b8bb h1:qZf2VJoiZFF5AcPJoz3h7kPcrAFlED2COaPUkfVzVIs=
-github.com/sikalabsvibe/sikalabs-proxmox-overview-v0 v0.0.0-20261231000053-f5754890b8bb/go.mod h1:ReCDoSXQsp0Wlz41LpVtC/JF7XGo1YEzKWiiWJE0k6g=
+github.com/sikalabsvibe/sikalabs-proxmox-overview-v0 v0.0.0-20261231002123-ea6357466eb5 h1:bQHiVn3VWzR3n3QOw0WL8as+IzaROAgui46GgQ2irQA=
+github.com/sikalabsvibe/sikalabs-proxmox-overview-v0 v0.0.0-20261231002123-ea6357466eb5/go.mod h1:ReCDoSXQsp0Wlz41LpVtC/JF7XGo1YEzKWiiWJE0k6g=
 github.com/spf13/cobra v1.10.2 h1:DMTTonx5m65Ic0GOoRY2c16WCbHxOOw6xxezuLaBpcU=
 github.com/spf13/cobra v1.10.2/go.mod h1:7C1pvHqHw5A4vrJfjNwvOdzYu0Gml16OCs2GRiTUUS4=
 github.com/spf13/pflag v1.0.9 h1:9exaQaMOCwffKiiiYk6/BndUBv+iRViNW+4lEMi0PvY=
